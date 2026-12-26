@@ -1,14 +1,25 @@
 <h1 align="center">Hi 👋, I'm Berke</h1>
-<h3 align="center">A passionate mobile developer from Turkey.</h3>
-<p align="left">
-</p>
-<h3 align="left"> 
+<h3 align="center">Senior Software Engineer based in Istanbul — payments, mobile, embedded &amp; IoT.</h3>
 
-<a href="https://wosberbondesu.github.io/" target="_blank" rel="noreferrer"> 
-Live Preview: wosberbondesu.github.io/
-</a> 
- 
- </h3>
-<h3 align="left">I am trying to create a unique project that will help your business or individual enterprise stand out.</h3>
-<p align="left">
+<h3 align="center">
+  <a href="https://wosberbondesu.github.io/" target="_blank" rel="noreferrer">Live: wosberbondesu.github.io</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/berkecanpinar/" target="_blank" rel="noreferrer">LinkedIn</a>
+</h3>
 
+This repository is my personal site, served by GitHub Pages. It is a single static page with no build step.
+
+| File | What it holds |
+| --- | --- |
+| `index.html` | All content: hero, about, experience, work, stack, services, contact |
+| `assets/css/site.css` | Styles, light and dark themes |
+| `assets/js/site.js` | Theme switch, scroll effects, the animated system diagram |
+| `assets/fonts/` | Self-hosted fonts (Bricolage Grotesque, Geist, Geist Mono — SIL OFL 1.1) |
+| `assets/images/og.png` | Preview image for shared links |
+| `assets/cv.pdf` | The CV behind the "Download CV" button |
+
+To preview locally, serve the folder with any static server, for example:
+
+```bash
+python3 -m http.server 8000
+```
