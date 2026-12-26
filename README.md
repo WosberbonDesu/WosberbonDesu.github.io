@@ -16,7 +16,6 @@ This repository is my personal site, served by GitHub Pages. It is a single stat
 | `assets/js/site.js` | Theme switch, scroll effects, the animated system diagram |
 | `assets/fonts/` | Self-hosted fonts (Bricolage Grotesque, Geist, Geist Mono — SIL OFL 1.1) |
 | `assets/images/og.png` | Preview image for shared links |
-| `assets/cv.pdf` | The CV behind the "Download CV" button |
 
 To preview locally, serve the folder with any static server, for example:
 
