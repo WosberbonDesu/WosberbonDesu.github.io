@@ -36,7 +36,7 @@
 <script>
 (function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}d.setAttribute('data-theme',t)}catch(e){}})();
 </script>
-<link rel="stylesheet" href="assets/css/site.css?v=3">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
 
 <script type="application/ld+json">
 {
@@ -63,6 +63,7 @@
   <defs>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bug" viewBox="-0.5 -1 12 12"><path fill="currentColor" shape-rendering="crispEdges" d="M2 0h1v1h-1zM8 0h1v1h-1zM3 1h1v1h-1zM7 1h1v1h-1zM3 2h5v1h-5zM2 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM1 5h2v1h-2zM4 5h2v1h-2zM7 5h3v1h-3zM0 6h1v1h-1zM2 6h7v1h-7zM10 6h1v1h-1zM1 7h9v1h-9zM3 8h5v1h-5zM2 9h1v1h-1zM8 9h1v1h-1z"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></g></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></g></symbol>
@@ -97,6 +98,7 @@
     </nav>
     <div class="nav-tools">
       <span class="clock js-only" title="Local time in Istanbul"><span>IST</span><time id="clock">--:--</time></span>
+      <a class="icon-btn nav-game js-only" href="#arcade" aria-label="Coffee break: play a small pixel game" title="Coffee break: play a game"><svg class="i" aria-hidden="true"><use href="#i-bug"/></svg></a>
       <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme">
         <svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
@@ -119,6 +121,7 @@
   <div class="menu-foot">
     <a href="https://www.linkedin.com/in/berkecanpinar/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://github.com/WosberbonDesu" target="_blank" rel="noopener">GitHub</a>
+    <a class="js-only" href="#arcade">Play a game</a>
   </div>
 </div>
 
@@ -230,7 +233,7 @@
       </div>
       <aside class="facts" data-reveal>
         <dl>
-          <div><dt>Now</dt><dd>R&amp;D Software Engineer<small>EDS · ASELSAN subcontractor</small></dd></div>
+          <div><dt>Now</dt><dd>Senior Software Engineer<small>EDS · ASELSAN subcontractor</small></dd></div>
           <div><dt>Based in</dt><dd>Istanbul, Türkiye<small>GMT+3 · working globally</small></dd></div>
           <div><dt>Focus</dt><dd>Payments · Mobile · Embedded &amp; IoT</dd></div>
           <div><dt>Languages</dt><dd>Turkish · English · Russian</dd></div>
@@ -263,7 +266,7 @@
           <span class="xp-now"><i></i>Current role</span>
         </div>
         <div class="xp-body">
-          <h3>R&amp;D Software Engineer</h3>
+          <h3>Senior Software Engineer</h3>
           <p class="xp-co">EDS <span>ASELSAN Subcontractor · Defense &amp; IoT</span></p>
           <ul class="xp-points">
             <li>Contributed to defense industry R&amp;D projects in partnership with ASELSAN — Türkiye’s leading defense electronics company.</li>
@@ -629,6 +632,55 @@
   </div>
 </section>
 
+<!-- ============ ARCADE ============ -->
+<section class="section arcade js-only" id="arcade">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-index"><span>5½</span>Coffee break</p>
+      <h2>Need a break? <em>Squash some bugs.</em></h2>
+      <p class="sec-lede">It’s 17:55 on a Friday and somebody just deployed. Keep production alive for as long as you can.</p>
+    </header>
+    <div class="arcade-grid">
+      <div class="game" data-reveal>
+        <header class="game-bar">
+          <span class="sys-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sys-title">friday-deploy.exe</span>
+          <div class="game-tools">
+            <button class="game-btn" id="gamePause" type="button" hidden>Pause</button>
+            <button class="game-btn" id="gameSound" type="button" aria-pressed="false">Sound off</button>
+          </div>
+        </header>
+        <div class="game-stage" id="gameStage">
+          <canvas id="gameCanvas" tabindex="0" aria-label="Friday Deploy, a pixel game. Tap or click the bugs before they reach the servers. On a keyboard, the arrow keys aim, Space squashes and P pauses.">This game needs a browser with canvas support.</canvas>
+          <div class="game-ui" id="gameUi">
+            <p class="game-res" id="gameRes" role="status" hidden></p>
+            <p class="game-msg" id="gameMsg">Squash the bugs before they reach production. Leave the features alone.</p>
+            <button class="btn btn-primary" id="gameStart" type="button">Start deploy</button>
+          </div>
+        </div>
+        <footer class="game-hud">
+          <span>squashed <b id="gameScore">0</b></span>
+          <span>best <b id="gameBest">0</b></span>
+          <span>sprint <b id="gameLevel">1</b></span>
+          <span class="game-leds" id="gameLives" role="img" aria-label="Production: 3 of 3 servers up">prod <i></i><i></i><i></i></span>
+        </footer>
+      </div>
+      <aside class="guide" data-reveal aria-labelledby="guideTitle">
+        <h3 id="guideTitle">Field guide</h3>
+        <ul>
+          <li><canvas data-sprite="bug" width="15" height="15" aria-hidden="true"></canvas><p><b>Bug</b><span>Garden variety. One tap.</span></p><em>+1</em></li>
+          <li><canvas data-sprite="race" width="15" height="15" aria-hidden="true"></canvas><p><b>Race condition</b><span>Small, fast and never where you expect it.</span></p><em>+2</em></li>
+          <li><canvas data-sprite="legacy" width="15" height="15" aria-hidden="true"></canvas><p><b>Legacy bug</b><span>Older than the codebase. Takes two taps.</span></p><em>+3</em></li>
+          <li><canvas data-sprite="heisen" width="15" height="15" aria-hidden="true"></canvas><p><b>Heisenbug</b><span>Vanishes when observed. Tap it again, quickly.</span></p><em>+4</em></li>
+          <li><canvas data-sprite="feat" width="15" height="15" aria-hidden="true"></canvas><p><b>Feature</b><span>Looks like a bug, isn’t. Let it ship: squashing one costs you a server.</span></p><em>+5</em></li>
+          <li><canvas data-sprite="coffee" width="15" height="15" aria-hidden="true"></canvas><p><b>Coffee</b><span>Slows everything down. Except you.</span></p><em>slow-mo</em></li>
+        </ul>
+        <p class="guide-keys">Tap or click to squash. On a keyboard: <kbd>←↑↓→</kbd> aim, <kbd>Space</kbd> squashes, <kbd>P</kbd> pauses.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACT ============ -->
 <section class="section contact" id="contact">
   <div class="wrap">
@@ -677,6 +729,7 @@
     <nav class="footer-links" aria-label="Social">
       <a href="https://github.com/WosberbonDesu" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/berkecanpinar/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="js-only" href="#arcade">Coffee break</a>
       <a href="#top">Back to top ↑</a>
     </nav>
   </div>
@@ -686,5 +739,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/js/site.js?v=2" defer></script>
+<script src="assets/js/game.js?v=1" defer></script>
 </body>
 </html>

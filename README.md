@@ -11,9 +11,10 @@ This repository is my personal site, served by GitHub Pages. It is a single stat
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | All content: hero, about, experience, work, stack, services, contact |
+| `index.html` | All content: hero, about, experience, work, stack, services, coffee break, contact |
 | `assets/css/site.css` | Styles, light and dark themes |
 | `assets/js/site.js` | Theme switch, scroll effects, the animated system diagram |
+| `assets/js/game.js` | Friday Deploy, the small pixel game in the coffee-break section |
 | `assets/fonts/` | Self-hosted fonts (Bricolage Grotesque, Geist, Geist Mono — SIL OFL 1.1) |
 | `assets/images/og.png` | Preview image for shared links |
 
